@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Pulsefy</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <div class="app-shell">
+      <aside class="sidebar">
+        <div class="brand">
+          <div class="brand__badge">P</div>
+          <div>
+            <p class="eyebrow">Clone inspirado no Spotify</p>
+            <h1>Pulsefy</h1>
+          </div>
+        </div>
+
+        <nav class="sidebar__section">
+          <button class="nav-link nav-link--active" type="button">Início</button>
+          <button class="nav-link" type="button">Buscar</button>
+          <button class="nav-link" type="button">Sua Biblioteca</button>
+        </nav>
+
+        <section class="sidebar__section">
+          <div class="section-heading">
+            <h2>Playlists</h2>
+            <span id="playlist-count">0 coleções</span>
+          </div>
+          <div id="playlist-list" class="playlist-list"></div>
+        </section>
+      </aside>
+
+      <main class="main-content">
+        <section id="hero" class="hero"></section>
+
+        <section class="content-block">
+          <div class="section-heading">
+            <h2>Feito para você</h2>
+            <span>Seleções fictícias com clima de streaming</span>
+          </div>
+          <div id="highlight-grid" class="highlight-grid"></div>
+        </section>
+
+        <section class="content-block">
+          <div class="section-heading">
+            <h2>Faixas da playlist</h2>
+            <span id="track-summary">0 músicas</span>
+          </div>
+
+          <div class="track-table">
+            <div class="track-table__head">
+              <span>#</span>
+              <span>Título</span>
+              <span>Álbum</span>
+              <span>Duração</span>
+            </div>
+            <div id="track-list" class="track-table__body"></div>
+          </div>
+        </section>
+      </main>
+    </div>
+
+    <footer class="player">
+      <div class="player__track">
+        <div id="player-cover" class="player-cover"></div>
+        <div>
+          <strong id="player-title">Selecione uma música</strong>
+          <p id="player-artist">Artista fictício</p>
+        </div>
+      </div>
+
+      <div class="player__center">
+        <div class="player__controls">
+          <button id="prev-btn" class="control-btn" type="button" aria-label="Música anterior">
+            &#9664;&#9664;
+          </button>
+          <button id="play-btn" class="play-btn" type="button" aria-label="Tocar ou pausar">
+            &#9654;
+          </button>
+          <button id="next-btn" class="control-btn" type="button" aria-label="Próxima música">
+            &#9654;&#9654;
+          </button>
+        </div>
+
+        <div class="progress-row">
+          <span id="current-time">0:00</span>
+          <input id="progress-bar" type="range" min="0" max="100" value="0" aria-label="Barra de progresso" />
+          <span id="duration-time">0:00</span>
+        </div>
+      </div>
+
+      <div class="player__volume">
+        <span id="volume-label">Volume 70%</span>
+        <input id="volume-bar" type="range" min="0" max="100" value="70" aria-label="Controle de volume" />
+      </div>
+    </footer>
+
+    <script src="script.js"></script>
+  </body>
+</html>
